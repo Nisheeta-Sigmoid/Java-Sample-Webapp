@@ -77,6 +77,7 @@ docker build -t k8s_java_project:1.0 .
 - **Stage 1**: Uses Maven to build and compile your Java code
 - **Stage 2**: Uses Tomcat to run the final application
 - **Result**: A lightweight image (~300-400MB) with Tomcat server
+```
 
 ✅ **Expected Output**: Image `k8s_java_project:1.0` appears in your Docker images list
 
@@ -92,6 +93,7 @@ minikube start --driver=docker
 
 # Verify Minikube is running
 minikube status
+```
 
 ⏳ **Note**: First startup takes 1-2 minutes. Subsequent starts are faster.
 
@@ -104,6 +106,7 @@ Transfer your Docker image into Minikube's container registry so the Kubernetes 
 ```bash
 # Load the image into Minikube
 minikube image load k8s_java_project:1.0
+```
 
 ✅ **Expected Output**: `k8s_java_project:1.0` appears in Minikube's image list
 
